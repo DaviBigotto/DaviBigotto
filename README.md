@@ -1,4 +1,4 @@
-# Davi Bigotto
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0a192f&height=180&section=header&text=Davi%20Bigotto&fontSize=46&fontColor=64ffda&sub2=Engenheiro%20de%20Software%20%26%20IA&sub2FontSize=18&animation=fadeIn" width="100%" />
 
 **Engenheiro de Software & IA** · Agentes LLM, Automação de Processos e Arquitetura em Nuvem  
 São Paulo, Brasil · Análise e Desenvolvimento de Sistemas (FECAP)
@@ -28,10 +28,30 @@ Atualmente atuo no desenvolvimento de automações corporativas para compras, pi
 
 ### Stack Tecnológica
 
-- **Linguagens:** `TypeScript` · `Python` · `JavaScript` · `SQL` · `C#`
-- **IA & Automação:** `Agentes LLM` · `Engenharia de Prompt` · `n8n` · `TensorFlow` · `CNN & LSTM` · `Pandas`
-- **Backend & Frontend:** `Node.js` · `Express` · `React` · `PostgreSQL` · `APIs REST`
-- **Cloud & Ferramentas:** `AWS` · `Docker` · `Linux` · `Git` · `GitHub Actions`
+**Linguagens & Banco de Dados**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="38" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="38" alt="Python" title="Python" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="38" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="38" alt="C#" title="C#" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="38" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="38" alt="MySQL" title="MySQL" />
+</p>
+
+**IA, Frameworks & Cloud**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="38" alt="Node.js" title="Node.js" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="38" alt="React" title="React" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="38" alt="TensorFlow" title="TensorFlow" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="38" alt="AWS" title="AWS" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="38" alt="Docker" title="Docker" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="38" alt="Linux" title="Linux" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="38" alt="Git" title="Git" />
+</p>
+
+`Agentes LLM` · `Engenharia de Prompt` · `n8n` · `CNN & LSTM` · `Pandas` · `APIs REST`
 
 ---
 
